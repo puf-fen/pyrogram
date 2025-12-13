@@ -62,10 +62,8 @@ class Updates(TLObject):  # type: ignore
 
         .. autosummary::
             :nosignatures:
-            
+
             account.GetNotifyExceptions
-            account.UpdateConnectedBot
-            account.GetBotBusinessConnection
             contacts.DeleteContacts
             contacts.AddContact
             contacts.AcceptContact
@@ -76,7 +74,9 @@ class Updates(TLObject):  # type: ignore
             messages.ForwardMessages
             messages.EditChatTitle
             messages.EditChatPhoto
+            messages.AddChatUser
             messages.DeleteChatUser
+            messages.CreateChat
             messages.ImportChatInvite
             messages.StartBot
             messages.MigrateChat
@@ -104,21 +104,14 @@ class Updates(TLObject):  # type: ignore
             messages.GetExtendedMedia
             messages.SendBotRequestedPeer
             messages.SetChatWallPaper
-            messages.SendQuickReplyMessages
-            messages.DeleteQuickReplyMessages
-            messages.EditFactCheck
-            messages.DeleteFactCheck
-            messages.SendPaidReaction
-            messages.GetPaidReactionPrivacy
-            messages.ToggleTodoCompleted
-            messages.AppendTodoList
-            messages.ToggleSuggestedPostApproval
+            help.GetAppChangelog
             channels.CreateChannel
             channels.EditAdmin
             channels.EditTitle
             channels.EditPhoto
             channels.JoinChannel
             channels.LeaveChannel
+            channels.InviteToChannel
             channels.DeleteChannel
             channels.ToggleSignatures
             channels.EditBanned
@@ -137,21 +130,11 @@ class Updates(TLObject):  # type: ignore
             channels.ToggleAntiSpam
             channels.ToggleParticipantsHidden
             channels.UpdateColor
-            channels.ToggleViewForumAsMessages
-            channels.UpdateEmojiStatus
-            channels.SetBoostsToUnblockRestrictions
-            channels.RestrictSponsoredMessages
-            channels.UpdatePaidMessagesPrice
-            channels.ToggleAutotranslation
             bots.AllowSendMessage
             payments.AssignAppStoreTransaction
             payments.AssignPlayMarketTransaction
             payments.ApplyGiftCode
             payments.LaunchPrepaidGiveaway
-            payments.RefundStarsCharge
-            payments.UpgradeStarGift
-            payments.TransferStarGift
-            payments.UpdateStarGiftPrice
             phone.DiscardCall
             phone.SetCallRating
             phone.CreateGroupCall
@@ -167,12 +150,6 @@ class Updates(TLObject):  # type: ignore
             phone.StartScheduledGroupCall
             phone.JoinGroupCallPresentation
             phone.LeaveGroupCallPresentation
-            phone.CreateConferenceCall
-            phone.DeleteConferenceCallParticipants
-            phone.SendConferenceCallBroadcast
-            phone.InviteConferenceCallParticipant
-            phone.DeclineConferenceCallInvite
-            phone.GetGroupCallChainBlocks
             folders.EditPeerFolders
             chatlists.JoinChatlistInvite
             chatlists.JoinChatlistUpdates
